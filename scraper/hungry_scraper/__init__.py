@@ -1,0 +1,1 @@
+"""Hungry scraping sidecar package."""

@@ -1,0 +1,37 @@
+[package]
+name = "hungry"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97.1"
+description = "AI delivery deal hunter: ranks the best quality-to-value dishes with a colorful TUI"
+license = "MIT"
+
+[lib]
+name = "hungry"
+path = "src/lib.rs"
+
+[[bin]]
+name = "hungry"
+path = "src/main.rs"
+
+[dependencies]
+rig = { version = "0.47.2", default-features = false, features = [
+    "reqwest",
+    "agent",
+    "derive",
+    "rustls",
+] }
+anyhow = "1"
+tokio = { version = "1", features = [
+    "macros",
+    "rt-multi-thread",
+    "process",
+    "io-util",
+    "sync",
+    "time",
+] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+schemars = "1"
+ratatui = "0.30"
+dotenvy = "0.15"

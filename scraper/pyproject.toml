@@ -1,0 +1,9 @@
+[project]
+name = "hungry-scraper"
+version = "0.1.0"
+description = "Camoucat-powered scraping sidecar for the hungry delivery deal hunter"
+requires-python = ">=3.11"
+dependencies = [
+    "camoucat>=0.5.12",
+    "pypdf>=7.4.0",
+]

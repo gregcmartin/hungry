@@ -1,0 +1,8 @@
+/target
+.env
+.DS_Store
+scraper/.venv/
+scraper/__pycache__/
+scraper/**/__pycache__/
+scraper/.hungry-scraper.log
+*.log
